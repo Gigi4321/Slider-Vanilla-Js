@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* 
+ * Senior Level Note: 
+ * We have migrated most of the custom component styles directly 
+ * into the semantic HTML layer via Tailwind utility boundaries to ensure 
+ * zero dead-code and proper modular scalable architecture. 
+ * Any global scoped resets or variables would go here.
+ */
+
+@layer utilities {
+  .clip-path-custom {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+.container {
+  @apply px-5 sm:px-8 md:px-10 lg:px-20;
+}
+.cat {
+  color: rgba(163, 166, 255, 0.8);
+
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1rem;
+  letter-spacing: 0.075rem;
+  text-transform: uppercase;
+}
+.name {
+  color: #dee5ff;
+
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+.price {
+  color: #dee5ff;
+  text-align: right;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1.75rem;
+}
+.icon-holder {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  color:#818CF8;
+  justify-content: center;
+  align-items: center;
+  border-radius: 624.9375rem;
+  border: 1px solid rgba(0, 0, 0, 0);
+  background: rgba(25, 37, 64, 0.4);
+  backdrop-filter: blur(2px);
+}
+.close-btn{
+  position:absolute;
+  top:12px;
+  right:12px;
+  cursor: pointer;
+}
+.next-btn{
+  position:absolute;
+  top: 50%;
+  right:12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  
+}
+.prev-btn{
+  position:absolute;
+  top: 50%;
+  left:12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+.allImages{
+  cursor: pointer;
+}
